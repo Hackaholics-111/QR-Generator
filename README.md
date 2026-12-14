@@ -1,2 +1,2 @@
 # QR-Generator
-its generate qr code from andy upi id.
+its generate qr code from any upi id.
